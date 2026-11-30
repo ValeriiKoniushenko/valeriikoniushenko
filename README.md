@@ -12,13 +12,14 @@ Over six years of broad software development experience, including more than thr
 ## 🔗 Skills:
 - C++, Boost, MFC/ATL, QML, STL, FMT, OpenGL, VulkanAPI, OpenCV, Qt, UnrealEngine 4\5, WinAPI, SpiderMonkey, SFML/SDL, HLSL/GLSL, 
 - CMake, Make, Maven, Gradle
-- SQL, PostgreSQL, MySQL server, MongoDB,
-- Java, Kotlink, Android Studio
+- SQL, PostgreSQL, MySQL server, MongoDB, CouchDB, Redis
+- Go, Java, Kotlink, Android Studio
 - C#, ADO.NET
 - Ruby, RubyOnRails, React, ViteJS
 - PHP, Laravel, JS, jQuery, ViewJs, Bootstrap, WordPress, HTML\CSS\SASS\LESS\SCSS, WebGL
 - Python 2.x/3.x, Django
 - Git, Perforce, SVN
+- Ansible, Docker, Docker Compose
 
 ## 🔧 Work experience:
 1. IT Step
